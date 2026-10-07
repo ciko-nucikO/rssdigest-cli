@@ -10,4 +10,6 @@ python -m rssdigest.cli feeds.txt --since 24h --out digest.md
 and `#` comments are ignored. `--since` accepts `90m`, `24h`, `7d` or a bare
 hour count.
 
+Pass `--state seen.sqlite3` to keep links from earlier runs out of the digest.
+
 Tests: `python -m unittest discover -s tests`
